@@ -1,1 +1,1 @@
-https://github.com/quentin452/Mo-Creatures-Continuation/commit/4aca352b8dd1c0804f48d3342c830ad0089623bc
+Fix Spawn Cap calculation from Custom Mob Spawner [4aca352b8dd1c0804f48d3342c830ad0089623bc](https://github.com/quentin452/Mo-Creatures-Continuation/commit/4aca352b8dd1c0804f48d3342c830ad0089623bc)
