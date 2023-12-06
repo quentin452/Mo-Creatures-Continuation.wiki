@@ -1,3 +1,3 @@
-Code Simplifications
+-Code Simplifications
 
-Remove Custom Mob Spawner Requirement
+-Remove Custom Mob Spawner Requirement
